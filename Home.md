@@ -1,0 +1,24 @@
+O **Thesaurus** é o repositório de vocabulários controlados
+do projeto de pesquisa **[Arquitetura Tradicional]**.
+
+[Arquitetura Tradicional]: https://github.com/arqtrad/arqtrad.github.io/wiki/
+
+## Roteiro ##
+
+### Objetivos ###
+
+O objetivo deste repositório é estabelecer um ponto de partida para a constituição de um _tesauro_ da arquitetura tradicional de influência portuguesa. Os tesauros são listas hierarquizadas de vocabulário técnico, organizados segundo segundo árvores de conceitos genéricos e específicos, sinônimos e livremente relacionados. Os tesauros são fundamentais para indexar catálogos volumosos de itens, tais como as fichas de edificações produzidas por este projeto de pesquisa, permitindo a recuperação desses itens por meio de buscas por palavras-chave bem como de navegação em listas filtradas.
+
+O plano de trabalho a ser seguido concentrar-se-á no vocabulário pertinente para os elementos construtivos, espaciais e plásticos predominantes no interior do Brasil (região do Cerrado ampliado). Os objetivos específicos deste plano de trabalho são:
+
+1. Estabelecer a árvore hierárquica dos conceitos, tomando por base a hierarquia e as facetas do Art and Architecture Thesaurus (AAT) do Instituto Getty;
+
+2. Realizar o cruzamento entre os conceitos do AAT e termos registrados nos principais dicionários de arquitetura e arte de língua portuguesa, indicados na bibliografia deste Plano de Trabalho, acrescentando conceitos e organizando a lista de variantes de terminologia.
+
+3. Produzir notas explicativas exemplificadas para os conceitos e suas relações e uma justificativa geral da metodologia adotada, enfatizando a relevância deste tesauro para o estudo da arquitetura tradicional no interior do Brasil.
+
+O trabalho a ser desenvolvido consiste, portanto, em levantamento bibliográfico e apreciação crítica do vocabulário canônico na arquitetura tradicional. A competência necessária para realizar tal trabalho é um conhecimento corrente de história da arquitetura brasileira e capacidade de organização.
+
+
+### Metodologia ###
+

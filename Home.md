@@ -22,3 +22,8 @@ O trabalho a ser desenvolvido consiste, portanto, em levantamento bibliográfico
 
 ### Metodologia ###
 
+O trabalho se inicia com o estudo das relações hierárquicas e associativas num tesauro normativo como o Getty AAT.
+A pesquisa busca, em seguida, correspondências e extensões do vocabulário nos principais dicionários e obras de referência sobre arquitetura tradicional luso-brasileira.
+A estrutura dos principais conceitos será então esquematizada sob a forma de um gráfico em árvore.
+
+A elaboração do tesauro se baseia em bibliografia de referência disponível em acesso livre ou de fácil obtenção.

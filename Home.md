@@ -51,6 +51,7 @@ Topo da hierarquia
 │   │ │ └ sítios perdidos * [existe no TGN]
 │   │ └ <lugares inexistentes, desconhecidos, imaginários ou fantásticos> *
 │   ├ CONJUNTOS EDIFICADOS
+│   │ ├ traçados viários
 │   │ ├ tecidos construídos
 │   │ └ complexos de edificações
 │   ├ EDIFICAÇÕES SINGULARES
@@ -98,5 +99,40 @@ Topo da hierarquia
 | `†`    | Categoria existente no SICG (Iphan)         |
 | `[NP]` | Localização não preferencial na hierarquia  |
 
-Os nomes de categorias redigidos em `CAIXA ALTA` ou `<entre aspas angulares>` são unidades de classificação da hierarquia e não devem ser usados para descrever diretamente nenhum registro (edificação) dos documentários de arquitetura tradicional.
+Os nomes de categorias redigidos em `CAIXA ALTA` ou `<entre aspas angulares>` são unidades de classificação da hierarquia e não devem ser usados para descrever diretamente nenhum registro (edificação ou sítio) dos documentários de arquitetura tradicional.
 
+As `áreas culturais` em todas as escalas são definidas hierarquicamente, por exemplo:
+
+````
+Topo da hierarquia
+└ FACETA: OBJETOS
+  └ AMBIENTE CONSTRUÍDO
+    └ TERRITÓRIOS
+      └ áreas culturais
+        └ Império português
+          └ Estado do Brasil
+            └ Capitania geral dos Goyazes
+              └ Vila Boa de Goiás (sítio habitado)
+                ├ Vila Boa de Goiás (traçado viário)
+                ├ Vila Boa de Goiás (tecido construído)
+                └ largo do Chafariz da Boa Morte (sítio habitado)
+                  └ largo do Chafariz da Boa Morte (complexo de edificações)
+                    └ chafariz da Boa Morte
+````
+
+No esquema acima, os itens `Império português`, `Estado do Brasil`, `Capitania geral dos Goyazes`, `Vila Boa de Goiás (sítio habitado)` e `largo do Chafariz da Boa Morte (sítio habitado)` são elementos de vocabulário controlado que situam ou caracterizam os registros cadastrados nos documentários. Os itens `Vila Boa de Goiás (traçado viário)`, `Vila Boa de Goiás (tecido construído)`, `largo do Chafariz da Boa Morte (complexo de edificações)` e `chafariz da Boa Morte` são objetos físicos do ambiente construído que podem ou não estar inventariados nos documentários de arquitetura tradicional.
+
+A estrutura do vocabulário é poli-hierárquica, o que significa que o mesmo objeto pode ser classificado, ao mesmo tempo, sob a área cultural histórica da época da sua construção e *também* sob a área cultural da sua situação atual:
+
+````
+Topo da hierarquia
+└ FACETA: OBJETOS
+  └ AMBIENTE CONSTRUÍDO
+    └ TERRITÓRIOS
+      └ áreas culturais
+        └ Brasil (país)
+          └ Goiás (estado)
+            └ Goiás (cidade)
+              └ largo do Chafariz da Boa Morte (sítio habitado)
+                └ chafariz da Boa Morte
+````

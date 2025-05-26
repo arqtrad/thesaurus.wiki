@@ -120,7 +120,7 @@ Topo da hierarquia
                     └ chafariz da Boa Morte
 ````
 
-No esquema acima, os itens `Império português`, `Estado do Brasil`, `Capitania geral dos Goyazes`, `Vila Boa de Goiás (sítio habitado)` e `largo do Chafariz da Boa Morte (sítio habitado)` são elementos de vocabulário controlado que situam ou caracterizam os registros cadastrados nos documentários. Os itens `Vila Boa de Goiás (traçado viário)`, `Vila Boa de Goiás (tecido construído)`, `largo do Chafariz da Boa Morte (complexo de edificações)` e `chafariz da Boa Morte` são objetos físicos do ambiente construído que podem ou não estar inventariados nos documentários de arquitetura tradicional.
+No esquema acima, os itens `Império português`, `Estado do Brasil`, `Capitania geral dos Goyazes`, `Vila Boa de Goiás (sítio habitado)` e `largo do Chafariz da Boa Morte (sítio habitado)` são elementos de vocabulário controlado que situam ou caracterizam os registros cadastrados nos documentários. Os itens `Vila Boa de Goiás (traçado viário)`, `Vila Boa de Goiás (tecido construído)`, `largo do Chafariz da Boa Morte (complexo de edificações)` e `chafariz da Boa Morte` são objetos físicos do ambiente construído que podem ou não estar inventariados nos documentários de arquitetura tradicional. A ambiguidade é intencional, pois elementos que inicialmente são concebidos apenas como enquadramento geográfico de objetos do ambiente construído podem, eventualmente, eles próprios serem inventariados e estudados enquanto objetos territoriais.
 
 A estrutura do vocabulário é poli-hierárquica, o que significa que o mesmo objeto pode ser classificado, ao mesmo tempo, sob a área cultural histórica da época da sua construção e *também* sob a área cultural da sua situação atual:
 
@@ -135,4 +135,16 @@ Topo da hierarquia
             └ Goiás (cidade)
               └ largo do Chafariz da Boa Morte (sítio habitado)
                 └ chafariz da Boa Morte
+````
+
+Além disso, o mesmo objeto será *também* classificado segundo a sua natureza arquitetônica:
+
+````
+Topo da hierarquia
+└ FACETA: OBJETOS
+  └ AMBIENTE CONSTRUÍDO
+    └ ÁREAS LIVRES E EQUIPAMENTOS EXTERIORES
+      └ equipamentos exteriores
+        ┊ [outras especificações tipológicas conforme apropriado]
+        └ chafariz da Boa Morte
 ````

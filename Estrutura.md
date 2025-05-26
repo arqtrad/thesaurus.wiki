@@ -5,7 +5,7 @@ A estrutura hierárquica do vocabulário segue quanto possível a hierarquia do 
 As duas principais diferenças na estrutura hierárquica abaixo com respeito à do AAT estão na estrutura tipológica do `AMBIENTE CONSTRUÍDO` e na inclusão duma `FACETA: FORMA` distinta das classificações da `FACETA: OBJETOS`. A justificativa para distinguir entre objetos e sua morfologia é que, no AAT, a morfologia é usada como um instrumento para classificar objetos por inteiro em categorias específicas. No entanto, nos documentários de arquitetura tradicional, as características morfológicas são elementos combinatórios da descrição das edificações, de modo semelhante à implementação da `FACETA: MATERIAIS`.
 
 ````
-Topo da hierarquia
+TOPO DA HIERARQUIA
 ├ FACETA: CONCEITOS ABSTRATOS
 ├ FACETA: ATRIBUTOS
 ├ FACETA: ESTILOS E PERÍODOS
@@ -27,13 +27,13 @@ Topo da hierarquia
 │   ├ EDIFICAÇÕES SINGULARES
 │   │ ├ edificações
 │   │ │ ├ <edificações segundo sua forma>
-│   │ │ │ ├ <edificações segundo seu gabarito>
+│   │ │ │ ├ <edificações segundo seu gabarito> †
 │   │ │ │ └ <edificações segundo sua tipologia espacial>
 │   │ │ ├ <edificações segundo seu propósito>
-│   │ │ │  ├ casas !
-│   │ │ │  ├ palácios !
+│   │ │ │  ├ casas !†
+│   │ │ │  ├ palácios !†
 │   │ │ │  ├ abrigos !
-│   │ │ │  ├ edificações comunitárias !
+│   │ │ │  ├ edificações comunitárias !†
 │   │ │ │  ├ edificações cerimoniais !
 │   │ │ │  │ ├ antas
 │   │ │ │  │ ├ edificações funerárias †
@@ -43,10 +43,18 @@ Topo da hierarquia
 │   │ │ │  ├ edificações produtivas †
 │   │ │ │  ├ infraestrutura de transportes †
 │   │ │ │  └ monumentos
-│   │ │ ├ <edificações segundo sua implantação>
+│   │ │ ├ <edificações segundo sua implantação> *†
 │   │ │ ├ <edificações segundo seu princípio construtivo> *
 │   │ │ ├ <edificações segundo seu estado de conservação> !†
 │   │ │ └ <edificações segundo seu estado de preservação> *†
+│   │ │ └ <edificações segundo a proteção existente> †
+│   │ │   ├ Inscrição mundial
+│   │ │   ├ Inscrição federal / individual
+│   │ │   ├ Inscrição federal / parte de conjunto
+│   │ │   ├ Inscrição estadual / individual
+│   │ │   ├ Inscrição estadual / parte de conjunto
+│   │ │   ├ Inscrição municipal / individual
+│   │ │   ├ Inscrição municipal / parte de conjunto
 │   │ └ divisões das edificações
 │   │   ├ <componentes construtivos> *
 │   │   ├ pavimentos (divisões das edificações)

@@ -30,9 +30,54 @@ A elaboração do tesauro se baseia em bibliografia de referência disponível e
 
 ## Estrutura ##
 
-A estrutura hierárquica do vocabulário é a seguinte:
+A estrutura hierárquica do vocabulário segue quanto possível a hierarquia do Getty Art and Architecture Thesaurus. Contudo, o nosso vocabulário incorpora na mesma hierarquia os lugares, especialmente construídos, que podem ser objeto de investigação em história da arquitetura e do urbanismo.
 
 ````
 Topo da hierarquia
-├ Objetos
+├ FACETA: CONCEITOS ABSTRATOS
+├ FACETA: ATRIBUTOS
+├ FACETA: ESTILOS E PERÍODOS
+├ FACETA: AGENTES
+├ FACETA: AÇÕES
+├ FACETA: MATERIAIS
+├ FACETA: OBJETOS
+│ └ AMBIENTE CONSTRUÍDO
+│   ├ SÍTIOS E PAISAGENS
+│   │ ├ sítios habitados
+│   │ └ paisagens
+│   ├ CONJUNTOS EDIFICADOS
+│   │ ├ tecidos construídos
+│   │ └ complexos arquitetônicos
+│   ├ EDIFICAÇÕES SINGULARES
+│   │ ├ edificações
+│   │ │ ├ <edificações segundo sua forma>
+│   │ │ │ ├ <edificações segundo seu gabarito>
+│   │ │ │ └ <edificações segundo sua tipologia espacial>
+│   │ │ ├ <edificações segundo seu propósito> *
+│   │ │ │  ├ casas !
+│   │ │ │  ├ abrigos *
+│   │ │ │  └ arquitetura militar †
+│   │ │ └ <edificações segundo seu princípio construtivo> *
+│   │ │ ├ <edificações segundo sua implantação>
+│   │ └ divisões das edificações
+│   │   ├ <componentes construtivos> *
+│   │   ├ pavimentos (divisões das edificações)
+│   │   └ <unidades espaciais> *
+│   └ ÁREAS LIVRES E EQUIPAMENTOS EXTERIORES
+│     ├ áreas livres
+│     │ ├ <áreas livres segundo sua forma>
+│     │ ├ <áreas livres segundo seu propósito> *
+│     │ └ <áreas livres segundo sua implantação>
+│     └ equipamentos exteriores
+└ FACETA: FORMAS *
 ````
+
+### Observações ###
+
+| `*` | Categoria inexistente no AAT            |
+| `!` | Categoria deslocada com respeito ao AAT |
+| `†` | Categoria adaptada do SICG[^SICG]       |
+
+Os nomes de categorias redigidos em `CAIXA ALTA` ou `<entre aspas angulares>` são unidades de classificação da hierarquia e não devem ser usados para descrever diretamente nenhum registro (edificação) dos documentários de arquitetura tradicional.
+
+[^SICG]: Sistema Integrado de Conhecimento e Gestão, do Instituto do Patrimônio Histórico e Artístico Nacional (Brasil).

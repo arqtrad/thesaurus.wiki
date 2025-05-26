@@ -48,13 +48,15 @@ TOPO DA HIERARQUIA
 │   │ │ ├ <edificações segundo seu estado de conservação> !†
 │   │ │ └ <edificações segundo seu estado de preservação> *†
 │   │ │ └ <edificações segundo a proteção existente> †
-│   │ │   ├ Inscrição mundial
-│   │ │   ├ Inscrição federal / individual
-│   │ │   ├ Inscrição federal / parte de conjunto
-│   │ │   ├ Inscrição estadual / individual
-│   │ │   ├ Inscrição estadual / parte de conjunto
-│   │ │   ├ Inscrição municipal / individual
-│   │ │   ├ Inscrição municipal / parte de conjunto
+│   │ │   ├ mundial
+│   │ │   ├ federal / individual
+│   │ │   ├ federal / parte de conjunto
+│   │ │   ├ estadual / individual
+│   │ │   ├ estadual / parte de conjunto
+│   │ │   ├ municipal / individual
+│   │ │   ├ municipal / parte de conjunto
+│   │ │   ├ Entorno de sítio protegido
+│   │ │   └ Nenhuma
 │   │ └ divisões das edificações
 │   │   ├ <componentes construtivos> *
 │   │   ├ pavimentos (divisões das edificações)

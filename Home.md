@@ -11,7 +11,8 @@ O objetivo deste repositório é estabelecer um ponto de partida para a constitu
 
 O plano de trabalho a ser seguido concentrar-se-á no vocabulário pertinente para os elementos construtivos, espaciais e plásticos predominantes no interior do Brasil (região do Cerrado ampliado). Os objetivos específicos deste plano de trabalho são:
 
-1. Estabelecer a árvore hierárquica dos conceitos, tomando por base a hierarquia e as facetas do Art and Architecture Thesaurus (AAT) do Instituto Getty;
+1. Estabelecer a árvore hierárquica dos conceitos, tomando por base a hierarquia e as facetas do
+[Art and Architecture Thesaurus (AAT)] do Instituto Getty;
 
 2. Realizar o cruzamento entre os conceitos do AAT e termos registrados nos principais dicionários de arquitetura e arte de língua portuguesa, indicados na bibliografia deste Plano de Trabalho, acrescentando conceitos e organizando a lista de variantes de terminologia.
 
@@ -150,3 +151,5 @@ Topo da hierarquia
         ┊ [outras especificações tipológicas conforme apropriado]
         └ chafariz da Boa Morte
 ````
+
+[Art and Architecture Thesaurus (AAT)]: https://www.getty.edu/research/tools/vocabularies/aat/

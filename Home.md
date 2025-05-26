@@ -30,9 +30,9 @@ A elaboração do tesauro se baseia em bibliografia de referência disponível e
 
 ## Estrutura ##
 
-A estrutura hierárquica do vocabulário segue quanto possível a hierarquia do Getty Art and Architecture Thesaurus. Contudo, não distinguimos os lugares enquanto objetos classificáveis dos lugares enquanto localização geográfica dos objetos (que, no Getty, integram o Thesaurus of Geographic Names).
+A estrutura hierárquica do vocabulário segue quanto possível a hierarquia do Getty Art and Architecture Thesaurus (AAT). Contudo, não distinguimos os lugares enquanto objetos classificáveis dos lugares enquanto localização geográfica dos objetos, os quais no Getty, integram o Thesaurus of Geographic Names (TGN).
 
-As duas principais diferenças na estrutura hierárquica
+As duas principais diferenças na estrutura hierárquica abaixo com respeito à do AAT estão na estrutura tipológica do `AMBIENTE CONSTRUÍDO` e na inclusão duma `FACETA: FORMA` distinta das classificações da `FACETA: OBJETOS`. A justificativa para distinguir entre objetos e sua morfologia é que, no AAT, a morfologia é usada como um instrumento para classificar objetos por inteiro em categorias específicas. No entanto, nos documentários de arquitetura tradicional, as características morfológicas são elementos combinatórios da descrição das edificações, de modo semelhante à implementação da `FACETA: MATERIAIS`.
 
 ````
 Topo da hierarquia
@@ -45,12 +45,10 @@ Topo da hierarquia
 ├ FACETA: OBJETOS
 │ └ AMBIENTE CONSTRUÍDO
 │   ├ TERRITÓRIOS !
-│   │ ├ áreas culturais *
-│   │ │ ┊ [os elementos desta hierarquia devem ser classificados
-│   │ │ ┊ sob a hierarquia da área cultural à qual pertencem]
+│   │ ├ áreas culturais * [existe no TGN]
 │   │ │ ├ sítios habitados
 │   │ │ ├ paisagens
-│   │ │ └ sítios perdidos
+│   │ │ └ sítios perdidos * [existe no TGN]
 │   │ └ <lugares inexistentes, desconhecidos, imaginários ou fantásticos> *
 │   ├ CONJUNTOS EDIFICADOS
 │   │ ├ tecidos construídos
@@ -62,17 +60,17 @@ Topo da hierarquia
 │   │ │ │ └ <edificações segundo sua tipologia espacial>
 │   │ │ ├ <edificações segundo seu propósito>
 │   │ │ │  ├ casas !
-│   │ │ │  ├ palácios *
+│   │ │ │  ├ palácios !
 │   │ │ │  ├ abrigos !
-│   │ │ │  ├ construções comunitárias !
-│   │ │ │  ├ construções produtivas †
-│   │ │ │  ├ infraestrutura de transportes !†
-│   │ │ │  ├ construções cerimoniais
+│   │ │ │  ├ edificações comunitárias !
+│   │ │ │  ├ edificações cerimoniais !
 │   │ │ │  │ ├ antas
-│   │ │ │  │ ├ arquitetura funerária †
-│   │ │ │  │ ├ arquitetura religiosa
+│   │ │ │  │ ├ edificações funerárias †
+│   │ │ │  │ ├ edificações religiosas
 │   │ │ │  │ └ deposições rituais [NP]
 │   │ │ │  ├ fortificações †
+│   │ │ │  ├ edificações produtivas †
+│   │ │ │  ├ infraestrutura de transportes †
 │   │ │ │  └ monumentos
 │   │ │ ├ <edificações segundo sua implantação>
 │   │ │ ├ <edificações segundo seu princípio construtivo> *

@@ -274,7 +274,7 @@ As duas principais diferenças na estrutura hierárquica abaixo com respeito à 
 | `†`    | Categoria existente no SICG (Iphan)         |
 | `[NP]` | Localização não preferencial na hierarquia  |
 
-Os nomes de categorias redigidos em `CAIXA ALTA` ou `<entre aspas angulares>` são unidades de classificação da hierarquia e não devem ser usados para descrever diretamente nenhum registro (edificação ou sítio) dos documentários de arquitetura tradicional.
+Os nomes de categorias redigidos em *itálico* ou `<entre aspas angulares>` são unidades de classificação da hierarquia e não devem ser usados para descrever diretamente nenhum registro (edificação ou sítio) dos documentários de arquitetura tradicional.
 
 ## Princípios de classificação ##
 

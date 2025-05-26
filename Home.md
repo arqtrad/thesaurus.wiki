@@ -38,5 +38,5 @@ O preenchimento dos registros será realizado com o uso do software livre [Prot�
 
 ## 📋 A fazer ##
 
-- [ ] Mapa de ferramentas recomendadas;
-- [ ] Mapa de recursos técnicos em uso.
+- [ ] Mapa de [[Ferramentas recomendadas]];
+- [ ] Mapa de [[Recursos técnicos]] em uso.

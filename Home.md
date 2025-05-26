@@ -101,6 +101,8 @@ Topo da hierarquia
 
 Os nomes de categorias redigidos em `CAIXA ALTA` ou `<entre aspas angulares>` são unidades de classificação da hierarquia e não devem ser usados para descrever diretamente nenhum registro (edificação ou sítio) dos documentários de arquitetura tradicional.
 
+## Princípios de classificação ##
+
 As `áreas culturais` em todas as escalas são definidas hierarquicamente, por exemplo:
 
 ````

@@ -4,73 +4,268 @@ A estrutura hierárquica do vocabulário segue quanto possível a hierarquia do 
 
 As duas principais diferenças na estrutura hierárquica abaixo com respeito à do AAT estão na estrutura tipológica do `AMBIENTE CONSTRUÍDO` e na inclusão duma `FACETA: FORMA` distinta das classificações da `FACETA: OBJETOS`. A justificativa para distinguir entre objetos e sua morfologia é que, no AAT, a morfologia é usada como um instrumento para classificar objetos por inteiro em categorias específicas. No entanto, nos documentários de arquitetura tradicional, as características morfológicas são elementos combinatórios da descrição das edificações, de modo semelhante à implementação da `FACETA: MATERIAIS`.
 
-````
-TOPO DA HIERARQUIA
-├ FACETA: CONCEITOS ABSTRATOS
-├ FACETA: ATRIBUTOS
-├ FACETA: ESTILOS E PERÍODOS
-├ FACETA: AGENTES
-├ FACETA: AÇÕES
-├ FACETA: MATERIAIS
-├ FACETA: OBJETOS
-│ └ AMBIENTE CONSTRUÍDO
-│   ├ TERRITÓRIOS !
-│   │ ├ áreas culturais * [existe no TGN]
-│   │ │ ├ sítios habitados
-│   │ │ ├ paisagens
-│   │ │ └ sítios perdidos * [existe no TGN]
-│   │ └ <lugares inexistentes, desconhecidos, imaginários ou fantásticos> *
-│   ├ CONJUNTOS EDIFICADOS
-│   │ ├ traçados viários
-│   │ ├ tecidos construídos
-│   │ └ complexos de edificações
-│   ├ EDIFICAÇÕES SINGULARES
-│   │ ├ edificações
-│   │ │ ├ <edificações segundo sua forma>
-│   │ │ │ ├ <edificações segundo seu gabarito> †
-│   │ │ │ └ <edificações segundo sua tipologia espacial>
-│   │ │ ├ <edificações segundo seu propósito>
-│   │ │ │  ├ casas !†
-│   │ │ │  ├ palácios !†
-│   │ │ │  ├ abrigos !
-│   │ │ │  ├ edificações comunitárias !†
-│   │ │ │  ├ edificações cerimoniais !
-│   │ │ │  │ ├ antas
-│   │ │ │  │ ├ edificações funerárias †
-│   │ │ │  │ ├ edificações religiosas
-│   │ │ │  │ └ deposições rituais [NP]
-│   │ │ │  ├ fortificações †
-│   │ │ │  ├ edificações produtivas †
-│   │ │ │  ├ infraestrutura de transportes †
-│   │ │ │  └ monumentos
-│   │ │ ├ <edificações segundo sua implantação> *†
-│   │ │ ├ <edificações segundo seu princípio construtivo> *
-│   │ │ ├ <edificações segundo seu estado de conservação> !†
-│   │ │ └ <edificações segundo seu estado de preservação> *†
-│   │ │ └ <edificações segundo a proteção existente> †
-│   │ │   ├ mundial
-│   │ │   ├ federal / individual
-│   │ │   ├ federal / parte de conjunto
-│   │ │   ├ estadual / individual
-│   │ │   ├ estadual / parte de conjunto
-│   │ │   ├ municipal / individual
-│   │ │   ├ municipal / parte de conjunto
-│   │ │   ├ Entorno de sítio protegido
-│   │ │   └ Nenhuma
-│   │ └ divisões das edificações
-│   │   ├ <componentes construtivos> *
-│   │   ├ pavimentos (divisões das edificações)
-│   │   └ <unidades espaciais> *
-│   └ ÁREAS LIVRES E EQUIPAMENTOS EXTERIORES
-│     ├ áreas livres
-│     │ ├ <áreas livres segundo sua forma>
-│     │ ├ <áreas livres segundo seu propósito> *
-│     │ └ <áreas livres segundo sua implantação>
-│     └ equipamentos exteriores
-└ FACETA: FORMAS *
-````
+<details>
+  <summary>
+    <i>Topo da hierarquia</i>
+  </summary>
+  <ul>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Conceitos abstratos</i>
+        </summary>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Atributos</i>
+        </summary>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Estilos e períodos</i>
+        </summary>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Agentes</i>
+        </summary>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Atividades</i>
+        </summary>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Materiais</i>
+        </summary>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Objetos</i>
+        </summary>
+        <ul>
+          <li>
+            <details>
+              <summary>
+                <i>Ambiente construído</i>
+              </summary>
+              <ul>
+                <li>
+                  <details>
+                    <summary>
+                      <i>Territórios</i> !
+                    </summary>
+                    <ul>
+                      <li>
+                        <details>
+                          <summary>
+                            áreas culturais * [existe no TGN]
+                          </summary>
+                          <ul>
+                            <li>
+                              <details>
+                                <summary>
+                                  sítios habitados
+                                </summary>
+                              </details>
+                            </li>
+                            <li>
+                              <details>
+                                <summary>
+                                  paisagens
+                                </summary>
+                              </details>
+                            </li>
+                            <li>
+                              <details>
+                                <summary>
+                                  sítios perdidos * [existe no TGN]
+                                </summary>
+                              </details>
+                            </li>
+                          </ul>
+                        </details>
+                      </li>
+                      <li>
+                        <details>
+                          <summary>
+                            &lt;lugares inexistentes, desconhecidos, imaginários ou fantásticos&gt; *
+                          </summary>
+                          <ul>
+                            <li>lugares inexistentes</li>
+                            <li>lugares desconhecidos</li>
+                            <li>lugares imaginários</li>
+                          </ul>
+                        </details>
+                      </li>
+                    </ul>
+                  </details>
+                </li>
+                <li>
+                  <details>
+                    <summary>
+                      <i>Conjuntos edificados</i>
+                    </summary>
+                    <ul>
+                      <li>
+                        traçados viários
+                      </li>
+                      <li>
+                        tecidos construídos
+                      </li>
+                      <li>
+                        complexos de edificações
+                      </li>
+                    </ul>
+                  </details>
+                </li>
+                <li>
+                  <details>
+                    <summary>
+                      <i>Edificações singulares</i>
+                    </summary>
+                    <ul>
+                      <li>
+                        <details>
+                          <summary>
+                            edificações
+                          </summary>
+                          <ul>
+                            <li>
+                              <details>
+                                <summary>
+                                  &lt;edificações segundo sua forma&gt;
+                                </summary>
+                                <ul>
+                                  <li>&lt;edificações segundo seu gabarito&gt; †</li>
+                                  <li>&lt;edificações segundo sua tipologia espacial&gt;</li>
+                                </ul>
+                              </details>
+                            </li>
+                            <li>
+                              <details>
+                                <summary>
+                                  &lt;edificações segundo seu propósito&gt;
+                                </summary>
+                                <ul>
+                                  <li>casas !†</li>
+                                  <li>palácios !†</li>
+                                  <li>abrigos !†</li>
+                                  <li>edificações comunitárias !†</li>
+                                  <li>
+                                    <details>
+                                      <summary>
+                                        edificações cerimoniais !
+                                      </summary>
+                                      <ul>
+                                        <li>antas</li>
+                                        <li>edificações funerárias †</li>
+                                        <li>edificações religiosas</li>
+                                        <li>deposições rituais [NP]</li>
+                                      </ul>
+                                    </details>
+                                  </li>
+                                  <li>
+                                    fortificações !
+                                  </li>
+                                  <li>
+                                    edificações produtivas !
+                                  </li>
+                                  <li>
+                                    infraestrutura de transportes !
+                                  </li>
+                                  <li>
+                                    monumentos
+                                  </li>
+                                </ul>
+                              </details>
+                            </li>
+                            <li>
+                              &lt;edificações segundo sua implantação&gt; *†
+                            </li>
+                            <li>
+                              &lt;edificações segundo seu princípio construtivo&gt; *
+                            </li>
+                            <li>
+                              &lt;edificações segundo seu estado de conservação&gt; !†
+                            </li>
+                            <li>
+                              &lt;edificações segundo seu estado de preservação&gt; *†
+                            </li>
+                            <li>
+                              &lt;edificações segundo a proteção existente&gt; *†
+                            </li>
+                          </ul>
+                        </details>
+                      </li>
+                      <li>
+                        <details>
+                          <summary>
+                            divisões das edificações
+                          </summary>
+                          <ul>
+                            <li>&lt;sistemas construtivos&gt; *</li>
+                            <li>pavimentos (divisões das edificações)</li>
+                            <li>&lt;unidades espaciais&gt; *</li>
+                          </ul>
+                        </details>
+                      </li>
+                    </ul>
+                  </details>
+                </li>
+                <li>
+                  <details>
+                    <summary>
+                      <i>Áreas livres e equipamentos exteriores</i>
+                    </summary>
+                    <ul>
+                      <li>
+                        <details>
+                          <summary>
+                            áreas livres
+                          </summary>
+                          <ul>
+                            <li>&lt;áreas livres segundo sua forma&gt;</li>
+                            <li>&lt;áreas livres segundo seu propósito&gt;</li>
+                            <li>&lt;áreas livres segundo sua implantação&gt;</li>
+                          </ul>
+                        </details>
+                      </li>
+                      <li>equipamentos exteriores</li>
+                    </ul>
+                  </details>
+                </li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>
+          <i>Faceta: Forma</i> *
+        </summary>
+      </details>
+    </li>
+  </ul>
+</details>
 
-### Observações ###
+
+### Legenda ###
 
 |        |                                             |
 |:------:|---------------------------------------------|

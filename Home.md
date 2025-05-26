@@ -27,3 +27,12 @@ A pesquisa busca, em seguida, correspondências e extensões do vocabulário nos
 A estrutura dos principais conceitos será então esquematizada sob a forma de um gráfico em árvore.
 
 A elaboração do tesauro se baseia em bibliografia de referência disponível em acesso livre ou de fácil obtenção.
+
+## Estrutura ##
+
+A estrutura hierárquica do vocabulário é a seguinte:
+
+````
+Topo da hierarquia
+├ Objetos
+````

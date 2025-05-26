@@ -3,7 +3,7 @@ do projeto de pesquisa **[Arquitetura Tradicional]**.
 
 [Arquitetura Tradicional]: https://github.com/arqtrad/arqtrad.github.io/wiki/
 
-## Roteiro ##
+## 🗺️ Roteiro ##
 
 ### Objetivos ###
 
@@ -34,3 +34,9 @@ O preenchimento dos registros será realizado com o uso do software livre [Prot�
 [Art and Architecture Thesaurus (AAT)]: https://www.getty.edu/research/tools/vocabularies/aat/
 
 [Protégé]: https://protege.stanford.edu/
+
+
+## 📋 A fazer ##
+
+- [ ] Mapa de ferramentas recomendadas;
+- [ ] Mapa de recursos técnicos em uso.

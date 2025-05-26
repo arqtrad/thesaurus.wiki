@@ -30,7 +30,9 @@ A elaboração do tesauro se baseia em bibliografia de referência disponível e
 
 ## Estrutura ##
 
-A estrutura hierárquica do vocabulário segue quanto possível a hierarquia do Getty Art and Architecture Thesaurus. Contudo, o nosso vocabulário incorpora na mesma hierarquia os lugares, especialmente construídos, que podem ser objeto de investigação em história da arquitetura e do urbanismo.
+A estrutura hierárquica do vocabulário segue quanto possível a hierarquia do Getty Art and Architecture Thesaurus. Contudo, não distinguimos os lugares enquanto objetos classificáveis dos lugares enquanto localização geográfica dos objetos (que, no Getty, integram o Thesaurus of Geographic Names).
+
+As duas principais diferenças na estrutura hierárquica
 
 ````
 Topo da hierarquia
@@ -42,23 +44,40 @@ Topo da hierarquia
 ├ FACETA: MATERIAIS
 ├ FACETA: OBJETOS
 │ └ AMBIENTE CONSTRUÍDO
-│   ├ SÍTIOS E PAISAGENS
-│   │ ├ sítios habitados
-│   │ └ paisagens
+│   ├ TERRITÓRIOS !
+│   │ ├ áreas culturais *
+│   │ │ ┊ [os elementos desta hierarquia devem ser classificados
+│   │ │ ┊ sob a hierarquia da área cultural à qual pertencem]
+│   │ │ ├ sítios habitados
+│   │ │ ├ paisagens
+│   │ │ └ sítios perdidos
+│   │ └ <lugares inexistentes, desconhecidos, imaginários ou fantásticos> *
 │   ├ CONJUNTOS EDIFICADOS
 │   │ ├ tecidos construídos
-│   │ └ complexos arquitetônicos
+│   │ └ complexos de edificações
 │   ├ EDIFICAÇÕES SINGULARES
 │   │ ├ edificações
 │   │ │ ├ <edificações segundo sua forma>
 │   │ │ │ ├ <edificações segundo seu gabarito>
 │   │ │ │ └ <edificações segundo sua tipologia espacial>
-│   │ │ ├ <edificações segundo seu propósito> *
+│   │ │ ├ <edificações segundo seu propósito>
 │   │ │ │  ├ casas !
-│   │ │ │  ├ abrigos *
-│   │ │ │  └ arquitetura militar †
-│   │ │ └ <edificações segundo seu princípio construtivo> *
+│   │ │ │  ├ palácios *
+│   │ │ │  ├ abrigos !
+│   │ │ │  ├ construções comunitárias !
+│   │ │ │  ├ construções produtivas †
+│   │ │ │  ├ infraestrutura de transportes !†
+│   │ │ │  ├ construções cerimoniais
+│   │ │ │  │ ├ antas
+│   │ │ │  │ ├ arquitetura funerária †
+│   │ │ │  │ ├ arquitetura religiosa
+│   │ │ │  │ └ deposições rituais [NP]
+│   │ │ │  ├ fortificações †
+│   │ │ │  └ monumentos
 │   │ │ ├ <edificações segundo sua implantação>
+│   │ │ ├ <edificações segundo seu princípio construtivo> *
+│   │ │ ├ <edificações segundo seu estado de conservação> !†
+│   │ │ └ <edificações segundo seu estado de preservação> *†
 │   │ └ divisões das edificações
 │   │   ├ <componentes construtivos> *
 │   │   ├ pavimentos (divisões das edificações)
@@ -74,10 +93,12 @@ Topo da hierarquia
 
 ### Observações ###
 
-| `*` | Categoria inexistente no AAT            |
-| `!` | Categoria deslocada com respeito ao AAT |
-| `†` | Categoria adaptada do SICG[^SICG]       |
+|        |                                             |
+|:------:|---------------------------------------------|
+| `*`    | Categoria inexistente no AAT                |
+| `!`    | Conceituação divergente com respeito ao AAT |
+| `†`    | Categoria existente no SICG (Iphan)         |
+| `[NP]` | Localização não preferencial na hierarquia  |
 
 Os nomes de categorias redigidos em `CAIXA ALTA` ou `<entre aspas angulares>` são unidades de classificação da hierarquia e não devem ser usados para descrever diretamente nenhum registro (edificação) dos documentários de arquitetura tradicional.
 
-[^SICG]: Sistema Integrado de Conhecimento e Gestão, do Instituto do Patrimônio Histórico e Artístico Nacional (Brasil).

@@ -9,6 +9,8 @@ do projeto de pesquisa **[Arquitetura Tradicional]**.
 
 O objetivo deste repositório é estabelecer um ponto de partida para a constituição de um _tesauro_ da arquitetura tradicional de influência portuguesa. Os tesauros são listas hierarquizadas de vocabulário técnico, organizados segundo segundo árvores de conceitos genéricos e específicos, sinônimos e livremente relacionados. Os tesauros são fundamentais para indexar catálogos volumosos de itens, tais como as fichas de edificações produzidas por este projeto de pesquisa, permitindo a recuperação desses itens por meio de buscas por palavras-chave bem como de navegação em listas filtradas.
 
+Os tesauros de "arte e arquitetura" existentes, e sobretudo o Getty Art and Architecture Thesaurus, concentram-se no escopo das obras de arte eruditas e na descrição de elementos ornamentais ou figurativos. Por outro lado, o nosso projeto de pesquisa carece de um vocabulário hierarquizado para descrever técnicas construtivas vernaculares e características de composição espacial da arquitetura. O emprego de um vocabulário controlado é indispensável para se realizar análises computacionais em massa das edificações cadastradas.
+
 O plano de trabalho a ser seguido concentrar-se-á no vocabulário pertinente para os elementos construtivos, espaciais e plásticos predominantes no interior do Brasil (região do Cerrado ampliado). Os objetivos específicos deste plano de trabalho são:
 
 1. Estabelecer a [[árvore hierárquica dos conceitos|Estrutura]], tomando por base a hierarquia e as facetas do
@@ -17,6 +19,8 @@ O plano de trabalho a ser seguido concentrar-se-á no vocabulário pertinente pa
 2. Realizar o cruzamento entre os conceitos do AAT e termos registrados nos principais dicionários de arquitetura e arte de língua portuguesa, indicados na bibliografia deste Plano de Trabalho, acrescentando conceitos e organizando a lista de variantes de terminologia.
 
 3. Produzir notas explicativas exemplificadas para os conceitos e suas relações e uma justificativa geral da metodologia adotada, enfatizando a relevância deste tesauro para o estudo da arquitetura tradicional no interior do Brasil.
+
+4. Exemplificar a aplicabilidade do vocabulário, vinculando seus termos a fichas previamente cadastradas de edificações que constam da base de dados do projeto de pesquisa.
 
 O trabalho a ser desenvolvido consiste, portanto, em levantamento bibliográfico e apreciação crítica do vocabulário canônico na arquitetura tradicional. A competência necessária para realizar tal trabalho é um conhecimento corrente de história da arquitetura brasileira e capacidade de organização.
 

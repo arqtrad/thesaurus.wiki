@@ -30,7 +30,7 @@ Na janela `Settings`, estabelecer as configurações seguintes:
 
 - [x] Use Git user name when available
 
-Preencher o campo `ORCID` com o seu identificador do <orcid.org> **(Obrigatório)**
+Preencher o campo `ORCID` com o seu identificador do <https://orcid.org> **(Obrigatório)**
 
 #### New Entities ####
 

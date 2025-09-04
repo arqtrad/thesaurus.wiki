@@ -1,0 +1,51 @@
+## Protégé ##
+
+O Protégé é um programa para criação e gestão de ontologias,
+que pode ser usado também para construção de vocabulários controlados.
+
+### Como baixar ###
+
+O programa Protégé Desktop (não usar a versão web!)
+pode ser obtido no site <https://protege.stanford.edu/>.
+
+### Configuração básica ###
+
+Na janela `Settings`, estabelecer as configurações seguintes:
+
+#### New Entities Metadata ####
+
+- [x] Annotate new entities with creator (user)
+- Creator property: `http://purl.org/dc/terms/contributor`
+- Creator value: `Use ORCID`
+
+- [x] Annotate new entities with creation date/time
+- Date property: `http://purl.org/dc/terms/created`
+- Date value format: `ISO-8601`
+
+#### Renderer ###
+
+- Entity rendering: `Render by annotation property (e.g., rdfs:label, skos:prefLabel)`
+
+#### User details ####
+
+- [x] Use Git user name when available
+
+Preencher o campo `ORCID` com o seu identificador do <orcid.org> **(Obrigatório)**
+
+#### New Entities ####
+
+##### Entity IRI #####
+
+- Start with: `active ontology IRI`
+- Followed by: `/`
+- End with: `Auto-generated ID`
+
+##### Entity Label (for use with Auto-Generated ID) #####
+
+- [x] Numeric (iterative)
+- Prefix: *deixar em branco*
+- Suffix: *deixar em branco*
+- Digit count: `9`
+- Start: *Observar o maior número da ontologia existente e acrescentar +1*
+- End: `-1`
+- [x] Remember las ID between Protégé sessions

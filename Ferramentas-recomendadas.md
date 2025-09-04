@@ -30,7 +30,7 @@ Na janela `Settings`, estabelecer as configurações seguintes:
 
 - [x] Use Git user name when available
 
-Preencher o campo `ORCID` com o seu identificador do <https://orcid.org> **(Obrigatório)**
+Preencher o campo `ORCID` com o seu identificador do <https://orcid.org> ⚠️ **(Obrigatório)**
 
 #### New Entities ####
 
@@ -49,3 +49,13 @@ Preencher o campo `ORCID` com o seu identificador do <https://orcid.org> **(Obri
 - Start: *Observar o maior número da ontologia existente e acrescentar +1*
 - End: `-1`
 - [x] Remember las ID between Protégé sessions
+
+
+### Dicas de preenchimento ###
+
+- Todos os termos do vocabulário são `Classes`;
+- As relações hierárquicas devem ser preenchidas usando o campo `SubClassOf`
+  sempre do lado do descendente; usar a propriedade do objeto
+  `is in semantic relation with > has broader > broader term (XXX)`,
+  onde `XXX` corresponde ao tipo de relação hierárquica
+  (de acordo com a teoria dos vocabulários controlados);

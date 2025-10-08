@@ -46,3 +46,4 @@ O preenchimento dos registros será realizado com o uso do software livre [Prot�
 - [ ] Mapa de [[Recursos técnicos]] em uso;
 - [ ] Cadastrar lugares em formato compatível com o [[CIDOC-CRM]];
 - [ ] Verificar estrutura de conceitos conforme CIDOC-CRM e onde usá-los nas fichas do Documentário.
+- [ ] Estabelecer representação de tipologias e outros aspectos morfológicos como conceitos definidos pelo CIDOC-CRM, determinar como associar objetos aos conceitos (propriedades precisam ser estendidas?)

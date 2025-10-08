@@ -43,4 +43,6 @@ O preenchimento dos registros será realizado com o uso do software livre [Prot�
 ## 📋 A fazer ##
 
 - [ ] Mapa de [[Ferramentas recomendadas]];
-- [ ] Mapa de [[Recursos técnicos]] em uso.
+- [ ] Mapa de [[Recursos técnicos]] em uso;
+- [ ] Cadastrar lugares em formato compatível com o [[CIDOC-CRM]];
+- [ ] Verificar estrutura de conceitos conforme CIDOC-CRM e onde usá-los nas fichas do Documentário.

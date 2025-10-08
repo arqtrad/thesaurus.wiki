@@ -47,4 +47,5 @@ O preenchimento dos registros será realizado com o uso do software livre [Prot�
 - [ ] Cadastrar lugares em formato compatível com o [[CIDOC-CRM]];
 - [ ] Verificar estrutura de conceitos conforme CIDOC-CRM e onde usá-los nas fichas do Documentário.
 - [ ] Estabelecer representação de tipologias e outros aspectos morfológicos como conceitos definidos pelo CIDOC-CRM, determinar como associar objetos aos conceitos (propriedades precisam ser estendidas?);
-- [ ] Documentar representação de temporalidade (CIDOC-CRM E61 Time Primitive) baseado em [TimelineJS](https://timeline.knightlab.com/) e [Signore 1997](http://www.archimuse.com/publishing/ichim97/bartoli.pdf).
+- [ ] Documentar representação de temporalidade (CIDOC-CRM E61 Time Primitive) baseado em [TimelineJS](https://timeline.knightlab.com/) e [Signore 1997](http://www.archimuse.com/publishing/ichim97/bartoli.pdf);
+- [ ] Revisar e documentar representação da locação espacial (CIDOC-CRM P161 Has spatial projection) compatível com LeafletJS e GeoJSON.

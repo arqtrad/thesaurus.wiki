@@ -29,7 +29,8 @@ O trabalho a ser desenvolvido consiste, portanto, em levantamento bibliográfico
 
 Todo termo de vocabulário é uma instância da classe `E55 Type` do [[CIDOC-CRM]].
 Não é necessário definir subclasses no CIDOC-CRM uma vez que o controle da estrutura
-do vocabulário é feito diretamente na ontologia deste último.
+do vocabulário é feito diretamente na ontologia deste último
+(porém o CIDOC-CRM prevê relações de hierarquia conceitual e partitiva).
 
 
 ### Metodologia ###

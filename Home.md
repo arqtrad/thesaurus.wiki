@@ -25,6 +25,13 @@ O plano de trabalho a ser seguido concentrar-se-á no vocabulário pertinente pa
 O trabalho a ser desenvolvido consiste, portanto, em levantamento bibliográfico e apreciação crítica do vocabulário canônico na arquitetura tradicional. A competência necessária para realizar tal trabalho é um conhecimento corrente de história da arquitetura brasileira e capacidade de organização.
 
 
+### Fundamentação ###
+
+Todo termo de vocabulário é uma instância da classe `E55 Type` do [[CIDOC-CRM]].
+Não é necessário definir subclasses no CIDOC-CRM uma vez que o controle da estrutura
+do vocabulário é feito diretamente na ontologia deste último.
+
+
 ### Metodologia ###
 
 O trabalho se inicia com o estudo das relações hierárquicas e associativas num tesauro normativo como o Getty AAT.

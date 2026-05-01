@@ -3,6 +3,54 @@ do projeto de pesquisa **[Arquitetura Tradicional]**.
 
 [Arquitetura Tradicional]: https://github.com/arqtrad/arqtrad.github.io/wiki/
 
+## Resumo ##
+
+A abordagem convencional da preservação de bens culturais imóveis foi forjada 
+no paradigma da intervenção em monumentos eruditos, onde a singularidade de 
+cada obra é preponderante.
+No entanto, a preservação da arquitetura tradicional e popular dispersa em 
+sítios rurais e pequenas povoações no interior do Brasil exige um paradigma 
+seriado para documentar a produção, transmissão e aplicação de saberes 
+técnico--construtivos.
+Essa documentação é dificultada pela diversidade de vocabulário empregado para 
+designar sistemas e elementos da construção em diferentes regiões do Brasil,
+mas também pela carência de estudos quanto à abrangência geográfica e 
+cronológica no uso de diferentes sistemas e materiais.
+Visando a suprir essas dificuldades no âmbito de um projeto de documentação em 
+massa de casas tradicionais, este trabalho mostra o procedimento adotado pelos 
+autores para constituir um *thesaurus* (vocabulário controlado) aplicável às 
+casas estudadas e aos saberes regionais relevantes.
+Dicionários de arquitetura e referências bibliográficas sobre construção 
+tradicional e popular no Brasil formam um ponto de partida para compilar o 
+conteúdo desse vocabulário, complementado por termos descritivos de 
+características morfológicas e estruturais mais abstratas.
+
+No entanto, para se tornar um arcabouço útil ao conhecimento do patrimônio 
+cultural das nossas regiões e subculturas, o vocabulário controlado não pode 
+ser apenas uma compilação horizontal de termos e suas definições.
+Ele precisa se reger por boas práticas na hierarquização dos conceitos e na 
+implementação de meios técnicos para disponibilizá-lo para as pesquisas, 
+especialmente tendo em vista a leitura e análise automatizadas de grandes 
+conjuntos de dados por programas de computador.
+Para tanto, realizamos uma leitura crítica da hierarquia de termos do Art and 
+Architecture Thesaurus, criado pelo Getty Institute, atualmente o vocabulário 
+mais rico no campo disciplinar de história da arte e da arquitetura.
+Assim, identificamos lacunas descritivas e estruturantes no AAT, um vocabulário 
+que prioriza a descrição de obras de arte clássica e erudita,
+e evidenciamos a necessidade de estabelecer hierarquias e definir termos 
+pertinentes ao propósito de documentar e preservar os saberes e as construções 
+tradicionais e populares, especialmente no contexto das culturas edilícias 
+brasileiras.
+Por fim, mostramos como o uso do vocabulário proposto num formato de dados 
+abertos permite estender a capacidade de análise, interpretação e gestão de 
+grandes conjuntos de edificações.
+Para tanto, demonstramos a sua aplicação no cadastramento de edificações 
+segundo a especificação LIDO (Lightweight Information Describing Objects) e a 
+possibilidade da sua extensão para atender aos requisitos do Sistema Integrado 
+de Conhecimento e Gestão (SICG) do IPHAN e de métodos de análise topológica e 
+sintática do espaço.
+
+
 ## 🗺️ Roteiro ##
 
 ### Objetivos ###

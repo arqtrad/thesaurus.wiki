@@ -94,7 +94,7 @@ e, em seguida, observe as questões abaixo:
    $ source /path/to/venvs/atramhasis/bin/activate
    $ pip3.12 install --upgrade pip pip-tools
    $ pip3.12 install --upgrade cookiecutter
-   $ mkdir -p /path/to/deploy
+   $ mkdir -p /path/to/deploy && cd /path/to/deploy
    $ cookiecutter gh:OnroerendErfgoed/atramhasis --directory cookiecutters/scaffold
    $ cd /path/to/deploy/atramhasis_scaffold
    $ pip3.12 install -e ."[dev]"

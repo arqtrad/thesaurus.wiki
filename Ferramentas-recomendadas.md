@@ -69,3 +69,53 @@ Preencher o campo `ORCID` com o seu identificador do <https://orcid.org> ⚠️ 
   DEVE-SE sempre usar também a propriedade `broader > broaderPreferred`
   para indicar a qual árvore hierárquica que deve ser usada preferencialmente
   para mostrar o termo em questão.
+
+
+## Atramhasis ##
+
+[Atramhasis](https://github.com/OnroerendErfgoed/atramhasis) é uma aplicação 
+web para criação de vocabulários controlados, compatível com o padrão SKOS 
+(Simple Knowledge Organization Systems) e com integração embutida aos 
+vocabulários do Getty.
+
+### Como instalar ###
+
+A documentação online do Atramhasis está desatualizada e incompleta.
+Para a versão 3.2.1, comece lendo a
+[documentação padrão](https://atramhasis.readthedocs.io/en/latest/customisation.html#creating-your-own-project)
+e, em seguida, observe as questões abaixo:
+
+1.  O ambiente virtual precisa ser criado com uma versão do Python entre 3.10 e 
+    3.13.11; por exemplo, substituindo `/path/to/` pelas pastas que convier no 
+    seu sistema:
+
+   ```
+   $ python3.12 -m venv /path/to/venvs/atramhasis
+   $ source /path/to/venvs/atramhasis/bin/activate
+   $ pip3.12 install --upgrade pip pip-tools
+   $ pip3.12 install --upgrade cookiecutter
+   $ mkdir -p /path/to/deploy
+   $ cookiecutter gh:OnroerendErfgoed/atramhasis --directory cookiecutters/scaffold
+   $ cd /path/to/deploy/atramhasis_scaffold
+   $ pip3.12 install -e ."[dev]"
+   $ alembic upgrade head
+   ```
+
+2. Para verificar se o Atramhasis foi instalado com a versão mais atualizada, 
+   rodar o comando `pip freeze | grep atramhasis`. A versão deve ser 3.2.1 ou 
+   superior. Caso não seja, rodar `pip3.12 install atramhasis==3.2.1`
+
+3. Rodar o servidor com o comando `pserve development.ini` e pular para a seção 
+   da documentação intitulada
+   [Creating conceptschemes](https://atramhasis.readthedocs.io/en/latest/customisation.html#creating-conceptschemes).
+   A aplicação web estará acessível em <http://localhost:6543>.
+
+4. Incluir o português (pt) na lista de idiomas; ele estará disponível ao 
+   reiniciar o servidor.
+
+### Como usar ###
+
+🔜  Completar a documentação explicando como instalar os tradutores para o 
+Vocabulário Colaborativo em Artes e Arquitetura, Wikidata, e como 
+importar/exportar o tesauro em formato de texto.
+
